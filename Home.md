@@ -4,7 +4,7 @@ When reading this wiki it should become clear what it is, and what it is not, bu
 
 ## What is the connector architecture?
 
-The connector architecture is configuration based way to write code once and reuse it everywhere.
+The connector architecture is a configuration based way to write code once and reuse it everywhere.
 It has a prime focus on being extendable without restrictions for supporting data ecosystems.
 
 The connector architecture is designed with streaming data pipelines in mind. Here, the user configures their own pipeline, from start to finish with pre-existing processors (parts of the pipeline). The power of the connector architecture is its extensibility and platform independence, which makes possible to mix and match processors written in different programming languages.
